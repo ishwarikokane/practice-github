@@ -1,1 +1,1 @@
-greeting from master branch
+greeting combined from master anf conflict-demo branches
